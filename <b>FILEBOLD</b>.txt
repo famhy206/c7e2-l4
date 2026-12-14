@@ -1,0 +1,1 @@
+file name with a slash inside: becomes dir "<b>FILEBOLD<" + file "b>.txt"
